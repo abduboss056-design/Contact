@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: #4698a3;
+}
+.container{
+    width: 800px;
+    background: #376166;
+    padding: 30px;
+    border-radius: 10px;
+    position: absolute;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.container h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.container .box{
+    margin-bottom: 15px;
+}
+.container .box label{
+    display: block;
+    margin-bottom: 5px;
+}
+.container .box input,
+.container .box textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.container .box textarea{
+    resize: none;
+}
+.container .box button{
+    width: 100%;
+    padding: 10px;
+    background: #4698a3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.container .box button:hover{
+    background: #367a8c;
+}
+.contactme{
+    text-align: center;
+    margin-bottom: 20px;
+    width: 400px;
+    border: none;
+    color: #fff;
+    top: 0;
+    left: 50%;
+    transform: translate(0, 0);
+}
+.contactme h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.contactme p{
+    padding: 5px 0;
+    font-size: 16px;
+    color: #fff;
+}
+.social-icon{
+    font-size: 24px;
+    margin: 0 10px;
+    color: #fff;
+}
+.social-icon:hover{
+    color: #367a8c;
+}
+ p.email{
+    color: darkred;
+}
+    p.phone{
+        color: darkblue;
+    }
+    p.address{
+        color:aqua;
+    }
